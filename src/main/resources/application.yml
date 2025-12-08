@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://127.0.0.1:5432/app
+    username: appuser
+    password: apppassword
+  liquibase:
+    url: jdbc:postgresql://127.0.0.1:5432/app
+    user: appuser
+    password: apppassword
+    change-log: classpath:changelog.sql
+aws:
+  s3:
+    public-endpoint: http://127.0.0.1:9000/
+    endpoint: http://127.0.0.1:9001/
+    bucket-name: inventory-photos
+    region: us-east-1
+    access-key-id: minio-root-user
+    secret-access-key: minio-root-password

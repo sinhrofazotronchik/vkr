@@ -1,0 +1,113 @@
+[ {
+  "id" : null,
+  "name" : "ai",
+  "server" : null,
+  "created" : null,
+  "tokens" : [ {
+    "id" : null,
+    "name" : "ci-user",
+    "namespace" : null,
+    "created" : null,
+    "uuid" : "6c8f8498-e96e-45c6-8e9a-1dda26135bbc",
+    "kube_token" : "eyJhbGciOiJSUzI1NiIsImtpZCI6IjBLOFU5X0dueERoZ0NCbUFMUm16RVVuVFJWWENtUzZhWkFJRkNUcUEydDAifQ.eyJpc3MiOiJrdWJlcm5ldGVzL3NlcnZpY2VhY2NvdW50Iiwia3ViZXJuZXRlcy5pby9zZXJ2aWNlYWNjb3VudC9uYW1lc3BhY2UiOiJhaSIsImt1YmVybmV0ZXMuaW8vc2VydmljZWFjY291bnQvc2VjcmV0Lm5hbWUiOiJjaS11c2VyLXRva2VuIiwia3ViZXJuZXRlcy5pby9zZXJ2aWNlYWNjb3VudC9zZXJ2aWNlLWFjY291bnQubmFtZSI6ImNpLXVzZXIiLCJrdWJlcm5ldGVzLmlvL3NlcnZpY2VhY2NvdW50L3NlcnZpY2UtYWNjb3VudC51aWQiOiI2Nzk0YjMyNy1hZGE4LTQ5YWQtYjdmYS0xZGI5MWM2OWI1NWQiLCJzdWIiOiJzeXN0ZW06c2VydmljZWFjY291bnQ6YWk6Y2ktdXNlciJ9.tnC1CyuC6MYG0thPVSL9yjm4V9aG8QEfV-MnLkp4aN53VRiGchzrDsSNyvXNwd8qPzPul2qShdGazGnyls3V-3AFTaiYxFZgfGwO4_cDLyQ-NFahrd_0Wg54UATmRuUVFEbHo_tpmgkGEfWXoOqmibtt6k2s6pc3gS77YO1DygYNkFhhfL089qVFuQSLP5PV9NUKdXo4qGS14AZ_zYBxMn7dP_2Ru9jKtiOx5qhDv-WsNIhGD3emaekFFzMdJ0aWrpBRMlVU90m_xW7kM1NT5S7Oa80ozCpoebzIV4zqxN930EtdBHXBm2xHcKt5yjue696q20qKSg7gOUB9jwObOA",
+    "kube_ca" : "-----BEGIN CERTIFICATE-----\nMIIC/jCCAeagAwIBAgIBADANBgkqhkiG9w0BAQsFADAVMRMwEQYDVQQDEwprdWJl\ncm5ldGVzMB4XDTIzMDEzMDA5MjQwM1oXDTMzMDEyNzA5MjQwM1owFTETMBEGA1UE\nAxMKa3ViZXJuZXRlczCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAMq9\n9bPmiPO4en50hzRmJmsboyybqINL29H2oxRB+uYkBEZ5YguNvHKig4sPMtilVNCa\n5LjSRt+oKO5lsWBZU4fsvioXU2vZP0FQW2NaR3B9mKzNGDzPM8ecD/YPivjNF3Zs\n9FmId8ZYwiUvOYiD4foCpdZGzLAjNv1jK7U68w27RUyP74pandybHpxzuLdX4UvO\nBve0vTfZG/dNYe0cue6bu96BDiCF2ivxRufawnPGI/5OR9nb5AIrZSuKDZc7cvva\n3CzGvO+jyTMvzn41rGA7Ny5ZKGMGfRaP5p4AhAq37O5QBTU3YipQf61aZu/61u65\nVDfsy5JDbtcBxrZVUa0CAwEAAaNZMFcwDgYDVR0PAQH/BAQDAgKkMA8GA1UdEwEB\n/wQFMAMBAf8wHQYDVR0OBBYEFIT5SoW1uyRvDp7ip3TrmGqR1hzQMBUGA1UdEQQO\nMAyCCmt1YmVybmV0ZXMwDQYJKoZIhvcNAQELBQADggEBAJXJqUMVn/oP07ezr3hx\n44zbp6lEzoDlohFnyr74GkuQ+UJ1aUVrDDBaAQRhsZvC50RT+8jSPzM9Cyy/TVBq\nyNNfeXkF+QaPrIQtsePxZ9MSwguMUwC4VCV7zROdfjqR4eLy//Y59uN4cxzvCZcQ\n13Gf8hz3EaelBFz/j9czNktt0liIIdaTt4tY7RR6FugtRDQISFOxRABWh2miRGl+\neU8ybEhRjlOxwsPjkJSlKyzBQ8JuLW9Z/LfhQ7qoGrRGhoceSYxpWxqYD+r4/8yu\nVeparKZBC5EahVRnFcDeyzNSopd+DH8ba7T3zYgl5817bOoRf1uZ3Z+GUorqkVr5\nhhI=\n-----END CERTIFICATE-----\n"
+  } ],
+  "ingresses" : [ {
+    "id" : null,
+    "namespace" : null,
+    "name" : "neuromoon-front",
+    "ingressClass" : "traefik",
+    "description" : "",
+    "scm" : "",
+    "jira" : "",
+    "role" : "",
+    "uuid" : "a6ad38a6-1823-4db3-b3b0-5f9515103f01"
+  }, {
+    "id" : null,
+    "namespace" : null,
+    "name" : "neurocontrol",
+    "ingressClass" : "traefik",
+    "description" : "",
+    "scm" : "",
+    "jira" : "",
+    "role" : "",
+    "uuid" : "9fadf3c6-19df-4f05-8202-6a284e6f42b7"
+  }, {
+    "id" : null,
+    "namespace" : null,
+    "name" : "neuromoonapi",
+    "ingressClass" : "traefik",
+    "description" : "",
+    "scm" : "",
+    "jira" : "",
+    "role" : "",
+    "uuid" : "8c7d568c-22c7-40ee-a194-5fdf9f7f614c"
+  } ],
+  "uuid" : "b68b2883-6525-486b-bad3-5024f85ddafb"
+}, {
+  "id" : null,
+  "name" : "ai-platform",
+  "server" : null,
+  "created" : null,
+  "tokens" : [ {
+    "id" : null,
+    "name" : "ci-user",
+    "namespace" : null,
+    "created" : null,
+    "uuid" : "f78f69b6-b936-431f-908c-2587f83aabf9",
+    "kube_token" : "eyJhbGciOiJSUzI1NiIsImtpZCI6IjBLOFU5X0dueERoZ0NCbUFMUm16RVVuVFJWWENtUzZhWkFJRkNUcUEydDAifQ.eyJpc3MiOiJrdWJlcm5ldGVzL3NlcnZpY2VhY2NvdW50Iiwia3ViZXJuZXRlcy5pby9zZXJ2aWNlYWNjb3VudC9uYW1lc3BhY2UiOiJhaS1wbGF0Zm9ybSIsImt1YmVybmV0ZXMuaW8vc2VydmljZWFjY291bnQvc2VjcmV0Lm5hbWUiOiJjaS11c2VyLXRva2VuIiwia3ViZXJuZXRlcy5pby9zZXJ2aWNlYWNjb3VudC9zZXJ2aWNlLWFjY291bnQubmFtZSI6ImNpLXVzZXIiLCJrdWJlcm5ldGVzLmlvL3NlcnZpY2VhY2NvdW50L3NlcnZpY2UtYWNjb3VudC51aWQiOiJkMTc1ZGFkMC0xMjk4LTQzNTctYTA3Ni1jZWIwZWQ4NTk3YWQiLCJzdWIiOiJzeXN0ZW06c2VydmljZWFjY291bnQ6YWktcGxhdGZvcm06Y2ktdXNlciJ9.T1rXnbQ_gY4VPIqKR14qR-OlKgA2uD74zQcEj2F1ZlqExrM7KHRZqFud_EhHMDBmThpxv9NlmvDJYYwMSyn67gJrmDzpt8dV_fLy62rzWmnOAhANC0KZK0Vf7rov092Farcc5lkMeQHJ3iqZrH1zJXhk6abNaZ-Nml4eGYCj6tUAg2W0uSlnWK9ZU80IK9QL02exqDmaJl9dKVxwMIYKdIcHLCRGkvKjynWn5-wZUs4TIK9yl2J009pPQzXJDXGRcNZwFI4Fb8GOee3otzPBBXC-vc1HzSKXZZkPFQln6zRUPSjs4whlHgqMZX04Dc_Bx84-5_HpuZbTlD6JymXDUg",
+    "kube_ca" : "-----BEGIN CERTIFICATE-----\nMIIC/jCCAeagAwIBAgIBADANBgkqhkiG9w0BAQsFADAVMRMwEQYDVQQDEwprdWJl\ncm5ldGVzMB4XDTIzMDEzMDA5MjQwM1oXDTMzMDEyNzA5MjQwM1owFTETMBEGA1UE\nAxMKa3ViZXJuZXRlczCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAMq9\n9bPmiPO4en50hzRmJmsboyybqINL29H2oxRB+uYkBEZ5YguNvHKig4sPMtilVNCa\n5LjSRt+oKO5lsWBZU4fsvioXU2vZP0FQW2NaR3B9mKzNGDzPM8ecD/YPivjNF3Zs\n9FmId8ZYwiUvOYiD4foCpdZGzLAjNv1jK7U68w27RUyP74pandybHpxzuLdX4UvO\nBve0vTfZG/dNYe0cue6bu96BDiCF2ivxRufawnPGI/5OR9nb5AIrZSuKDZc7cvva\n3CzGvO+jyTMvzn41rGA7Ny5ZKGMGfRaP5p4AhAq37O5QBTU3YipQf61aZu/61u65\nVDfsy5JDbtcBxrZVUa0CAwEAAaNZMFcwDgYDVR0PAQH/BAQDAgKkMA8GA1UdEwEB\n/wQFMAMBAf8wHQYDVR0OBBYEFIT5SoW1uyRvDp7ip3TrmGqR1hzQMBUGA1UdEQQO\nMAyCCmt1YmVybmV0ZXMwDQYJKoZIhvcNAQELBQADggEBAJXJqUMVn/oP07ezr3hx\n44zbp6lEzoDlohFnyr74GkuQ+UJ1aUVrDDBaAQRhsZvC50RT+8jSPzM9Cyy/TVBq\nyNNfeXkF+QaPrIQtsePxZ9MSwguMUwC4VCV7zROdfjqR4eLy//Y59uN4cxzvCZcQ\n13Gf8hz3EaelBFz/j9czNktt0liIIdaTt4tY7RR6FugtRDQISFOxRABWh2miRGl+\neU8ybEhRjlOxwsPjkJSlKyzBQ8JuLW9Z/LfhQ7qoGrRGhoceSYxpWxqYD+r4/8yu\nVeparKZBC5EahVRnFcDeyzNSopd+DH8ba7T3zYgl5817bOoRf1uZ3Z+GUorqkVr5\nhhI=\n-----END CERTIFICATE-----\n"
+  } ],
+  "ingresses" : [ {
+    "id" : null,
+    "namespace" : null,
+    "name" : "bdd-neuro-front",
+    "ingressClass" : "nginx-internal",
+    "description" : "",
+    "scm" : "",
+    "jira" : "",
+    "role" : "",
+    "uuid" : "6085704f-c1f6-47f2-b829-71de452b2061"
+  }, {
+    "id" : null,
+    "namespace" : null,
+    "name" : "platform-allure",
+    "ingressClass" : "nginx-internal",
+    "description" : "",
+    "scm" : "",
+    "jira" : "",
+    "role" : "",
+    "uuid" : "6f073ace-f58e-4832-bebe-e4de94b30109"
+  }, {
+    "id" : null,
+    "namespace" : null,
+    "name" : "platform-allure-ui",
+    "ingressClass" : "nginx-internal",
+    "description" : "",
+    "scm" : "",
+    "jira" : "",
+    "role" : "",
+    "uuid" : "f3bd8be7-4283-4d85-ad0a-09649e6cbfba"
+  }, {
+    "id" : null,
+    "namespace" : null,
+    "name" : "api",
+    "ingressClass" : "nginx-internal",
+    "description" : "",
+    "scm" : "",
+    "jira" : "",
+    "role" : "",
+    "uuid" : "d0f6d1e3-ae5b-4d14-bf68-b212ad08e219"
+  }, {
+    "id" : null,
+    "namespace" : null,
+    "name" : "bdd-docs",
+    "ingressClass" : "traefik",
+    "description" : "",
+    "scm" : "",
+    "jira" : "",
+    "role" : "",
+    "uuid" : "09a01276-2a53-4a67-b845-6c3e9a0b37d3"
+  } ],
+  "uuid" : "b978b0a3-3c85-423f-aeab-8cbbc04bf04c"
+} ]

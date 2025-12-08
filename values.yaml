@@ -1,0 +1,54 @@
+resources:
+ limits:
+   cpu: 2.0
+   memory: 2Gi
+ requests:
+   cpu: 0.1
+   memory: 256Mi
+service:
+  port: 8080
+
+ports:
+  - name: http
+    containerPort: 8080
+    protocol: TCP
+  - name: metrics
+    containerPort: 8888
+    protocol: TCP
+probes:
+  livenessProbe:
+    enabled: true
+    httpGet:
+      path: /actuator/health
+      port: 8888
+    failureThreshold: 2
+    initialDelaySeconds: 5
+    periodSeconds: 5
+  readinessProbe:
+    enabled: true
+    httpGet:
+      path: /actuator/health
+      port: 8888
+    failureThreshold: 2
+    initialDelaySeconds: 5
+    periodSeconds: 5
+  startupProbe:
+    enabled: true
+    httpGet:
+      path: /actuator/health
+      port: 8888
+    failureThreshold: 30
+    initialDelaySeconds: 5
+    periodSeconds: 5
+
+autoscaling:
+  enabled: false
+  minReplicas: 1
+  maxReplicas: 3
+  targetMemoryUtilizationPercentage: 200
+
+podAnnotations:
+  prometheus.io/scrape: "true"
+  prometheus.io/port: "8888"
+  prometheus.io/path: "/actuator/prometheus"
+

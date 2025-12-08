@@ -1,0 +1,9 @@
+.gradle
+gradle
+gradlew
+gradlew.bat
+/.idea/
+/build/
+.idea
+/.idea/
+ignore/pg

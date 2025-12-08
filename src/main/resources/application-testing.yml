@@ -1,0 +1,45 @@
+spring:
+  security:
+    oauth2:
+      resourceServer:
+        jwt:
+          issuer-uri: http://test-server/realms/test-realm
+  rabbitmq:
+    host: rabbitmq.rabbitmq
+    port: 5672
+    username: lanitmanager
+    password: lanitmanager
+    virtual-host: /lanitmanager
+  datasource:
+    hikari:
+      transaction-isolation: TRANSACTION_READ_COMMITTED # TRANSACTION_READ_COMMITTED / TRANSACTION_REPEATABLE_READ / TRANSACTION_SERIALIZABLE
+      maximum-pool-size: 10
+    url: jdbc:postgresql://192.168.89.230:5437/vpnmanager
+    username: vpnmanager
+    password: lv9U3On73vql
+  liquibase:
+    url: jdbc:postgresql://192.168.89.230:5437/vpnmanager
+    user: vpnmanager
+    password: lv9U3On73vql
+    change-log: classpath:changelog.sql
+logging:
+  level:
+    org:
+      hibernate:
+        SQL: DEBUG
+        type:
+          descriptor:
+            sql:
+              BasicBinder: TRACE
+      springframework:
+        security: TRACE
+        transaction:
+          interceptor: TRACE
+management:
+  endpoints:
+    web:
+      base-path: /actuator/
+      exposure:
+        include: health,metrics,prometheus
+  server:
+    port: 8888

@@ -1,0 +1,60 @@
+variables:
+  NAMESPACE: lanit-manager
+  IMAGE: "${HARBOR_REGISTRY}/${HARBOR_PROJECT}/${CI_PROJECT_NAME}:test"
+  DOMAIN: "i.k8s.rnd.lanit.ru"
+  PROFILE: "test"
+before_script:
+  - if [ "$CI_COMMIT_REF_NAME" = "main" ]; then export IMAGE="${HARBOR_REGISTRY}/${HARBOR_PROJECT}/${CI_PROJECT_NAME}:latest"; fi
+  - if [ "$CI_COMMIT_REF_NAME" = "main" ]; then export DOMAIN="i.rnd.lanit.ru"; fi
+  - if [ "$CI_COMMIT_REF_NAME" = "main" ]; then export PROFILE="prod"; fi
+stages:
+  - package
+  - deploy
+
+
+push-back:
+  only:
+    - main
+    - dev
+  image: dhub.rnd.lanit.ru/docker:dind
+  stage: package
+  script:
+    - cat $GRADLE_GROOVY_INIT > init.gradle
+    - docker login -u "$HARBOR_REGISTRY_USER" -p "$HARBOR_REGISTRY_PASSWORD" $HARBOR_REGISTRY
+    - docker build -t $IMAGE .
+    - docker push $IMAGE
+
+deploy:
+  only:
+    - main
+    - dev
+  stage: deploy
+  image: registry.rnd.lanit.ru/helm-deploy
+  script:
+    - kubectl config use-context devops/k8s:$PROFILE
+    - |
+      cat > tmp.yaml << EOF
+      envVariables:
+        SPRING_PROFILES_ACTIVE: $PROFILE
+      image:
+        repository: $IMAGE
+      registrySecret:
+        name: "${CI_PROJECT_NAME}"
+        server: "${HARBOR_REGISTRY}"
+        username: "${HARBOR_REGISTRY_USER}"
+        password: "${HARBOR_REGISTRY_PASSWORD}"
+      imagePullSecrets:
+        - name: "${CI_PROJECT_NAME}"
+      ingress:
+        enabled: true
+        className: nginx-external
+        annotations: {}
+        hosts:
+          - host: $DOMAIN
+            paths:
+              - path: /api
+                pathType: Prefix
+      EOF
+    - helm upgrade --install -n $NAMESPACE $CI_PROJECT_NAME /app/deploy --set image.repository=$IMAGE -f values.yaml -f tmp.yaml
+
+

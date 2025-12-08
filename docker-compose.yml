@@ -18,7 +18,15 @@ services:
       - "./ingnore/init.sh:/docker-entrypoint-initdb.d/init.sh"
       - "./ignore/pg:/var/lib/postgresql/data"
     logging: *logging
-
+  minio:
+    image: bitnamilegacy/minio:latest
+    ports:
+      - 9000:9000
+      - 9001:9001
+    environment:
+      - MINIO_ROOT_USER=minio-root-user
+      - MINIO_ROOT_PASSWORD=minio-root-password
+      - MINIO_DEFAULT_BUCKETS=inventory-photos
   keycloak:
     image: quay.io/keycloak/keycloak:26.4
     command: ["start-dev", "--import-realm"]
