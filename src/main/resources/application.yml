@@ -1,3 +1,5 @@
+server:
+  port : 8081
 spring:
   datasource:
     url: jdbc:postgresql://127.0.0.1:5432/app
@@ -8,10 +10,28 @@ spring:
     user: appuser
     password: apppassword
     change-log: classpath:changelog.sql
+  security:
+    oauth2:
+      resourceServer:
+        jwt:
+          issuer-uri: http://localhost:8080/realms/inv
+      client:
+        registration:
+          keycloak:
+            client-id: app
+            client-secret: coXqX5B03lAHMkLxBs2VZRYxttkm9hUr
+            scope:
+              - openid
+              - profile
+        provider:
+          keycloak:
+            user-name-attribute: preferred_username
+            issuer-uri: http://localhost:8080/realms/inv
+
 aws:
   s3:
-    public-endpoint: http://127.0.0.1:9000/
-    endpoint: http://127.0.0.1:9001/
+    public-endpoint: http://127.0.0.1:9001/
+    endpoint: http://127.0.0.1:9000/
     bucket-name: inventory-photos
     region: us-east-1
     access-key-id: minio-root-user

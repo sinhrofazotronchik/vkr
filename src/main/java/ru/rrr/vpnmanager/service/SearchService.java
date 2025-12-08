@@ -23,7 +23,7 @@ public class SearchService {
             String userId,
             Pageable pageable) {
 
-        Specification<InventoryItem> spec = Specification.where(null);
+        Specification<InventoryItem> spec = Specification.where((Specification<InventoryItem>) null);
 
         if (query != null && !query.isEmpty()) {
             spec = spec.and((root, criteriaQuery, criteriaBuilder) ->

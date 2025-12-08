@@ -24,10 +24,10 @@ public class S3Service {
     private String bucketName;
 
     @Value("${aws.s3.endpoint}")
-    private String endpoint; // внутренний endpoint (например, http://s3-internal)
+    private String endpoint;
 
     @Value("${aws.s3.public-endpoint}")
-    private String publicEndpoint; // публичный endpoint (например, https://cdn.example.com)
+    private String publicEndpoint;
 
     /**
      * Перемещаем временный файл temp/... в permanent/...
@@ -75,7 +75,6 @@ public class S3Service {
                 RequestBody.fromBytes(file.getBytes())
         );
 
-        // В базе сохраняем только ключ!
         return InventoryPhoto.builder()
                 .path(key)
                 .build();

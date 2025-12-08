@@ -9,7 +9,9 @@ import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
+import ru.rrr.vpnmanager.entity.EquipmentStatus;
 import ru.rrr.vpnmanager.entity.InventoryItem;
+import ru.rrr.vpnmanager.service.EquipmentStatusService;
 
 import java.util.List;
 import java.util.UUID;

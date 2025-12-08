@@ -15,7 +15,7 @@ services:
     ports:
       - "5432:5432"
     volumes:
-      - "./ingnore/init.sh:/docker-entrypoint-initdb.d/init.sh"
+      - "./ignore/init.sh:/docker-entrypoint-initdb.d/init.sh"
       - "./ignore/pg:/var/lib/postgresql/data"
     logging: *logging
   minio:
@@ -35,12 +35,13 @@ services:
       KC_DB: postgres
       KC_DB_USERNAME: appuser
       KC_DB_PASSWORD: apppassword
+      KC_HOSTNAME: localhost
       KC_DB_URL: "jdbc:postgresql://postgres:5432/keycloak"
       KC_REALM_NAME: master
       KC_BOOTSTRAP_ADMIN_USERNAME: kkadmin
       KC_BOOTSTRAP_ADMIN_PASSWORD: kkpasword
     ports:
-      - 8080:8080
+      - "127.0.0.1:8080:8080"
 #    volumes:
 #      - ./keycloak:/opt/keycloak/data/import:ro
     logging: *logging
