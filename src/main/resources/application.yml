@@ -30,7 +30,7 @@ spring:
 
 aws:
   s3:
-    public-endpoint: http://127.0.0.1:9001/
+    public-endpoint: http://127.0.0.1:9000/
     endpoint: http://127.0.0.1:9000/
     bucket-name: inventory-photos
     region: us-east-1

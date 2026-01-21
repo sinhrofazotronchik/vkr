@@ -214,3 +214,10 @@ CREATE INDEX idx_equipment_assignments_assigned_at ON equipment_assignments(assi
 INSERT INTO accounts (email, login, full_name, role) VALUES
                                                          ('admin@company.com', 'admin', 'Администратор Системы', 'ADMIN'),
                                                          ('accountant@company.com', 'accountant', 'Бухгалтер Иванова', 'ACCOUNTANT');
+-- changeset rrr:1735328330224-30
+-- Тестовое оборудование
+INSERT INTO inventory_items (type, model, serial, inventory_number, os, office_version, in_domain, account_id, status) VALUES
+                                                                                                                           ('НОУТБУК', 'Dell Latitude 5420', 'CN-DELL-001', 'INV-2024-001', 'Windows 11 Pro', 'Microsoft 365', true, (SELECT id FROM accounts WHERE email = 'admin@company.com'), 'ACTIVE'),
+                                                                                                                           ('СИСТЕМНЫЙ БЛОК', 'HP ProDesk 400', 'CN-HP-001', 'INV-2024-002', 'Windows 10 Pro', 'Office 2019', true, (SELECT id FROM accounts WHERE email = 'admin@company.com'), 'ACTIVE'),
+                                                                                                                           ('МОНИТОР', 'Dell P2722H', 'CN-DELL-M001', 'INV-2024-003', NULL, NULL, false, (SELECT id FROM accounts WHERE email = 'admin@company.com'), 'IN_STOCK'),
+                                                                                                                           ('НОУТБУК', 'Lenovo ThinkPad X1', 'CN-LEN-001', 'INV-2024-004', 'Ubuntu 22.04', 'LibreOffice', false, (SELECT id FROM accounts WHERE email = 'admin@company.com'), 'UNDER_REPAIR');
